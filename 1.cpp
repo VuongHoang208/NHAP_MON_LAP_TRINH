@@ -18,7 +18,7 @@ int main() {
     }
     
     if (S < 0) {
-        printf("Loi: Bieu th?c trong can am!\n");
+        printf("Loi: Biểu thức trong cần âm!\n");
     } else {
         S = sqrt(S);
         printf("Ket qua S = %lf\n", S);
